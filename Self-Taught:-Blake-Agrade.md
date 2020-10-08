@@ -1,4 +1,5 @@
-# Page 4
+# Self Taught
+Blake Agrade
 
 "insert your info here"
 
