@@ -13,6 +13,5 @@ I used to work as a marketing coordinator, so I have gotten used to familiarizin
 link:<br/>
  
 [coursera](https://www.coursera.org)<br/>
-[pros & cons](https://www.webcodebuddy.com/77-the-pros-and-cons-of-self-taught-coding-vs-bootcamps-vs-a-computer-science-degree/)
-
+[pros & cons](https://www.webcodebuddy.com/77-the-pros-and-cons-of-self-taught-coding-vs-bootcamps-vs-a-computer-science-degree/)<br/>
 [Table of Contents](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Table-of-Contents)
