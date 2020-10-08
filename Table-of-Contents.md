@@ -4,7 +4,7 @@
 
 [Table of Contents](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Table-of-Contents)
 
-Bachelor's Program/Associate Transfer: Thuy-Trang Linda Danh
+[Bachelor's Program/Associate Transfer: Thuy-Trang Linda Danh](https://github.com/lindanhh/IT115-wiki-assignment/wiki/BACS-BAS-AAS-T:-Thuy-Trang-Linda-Danh)
 
 Certificate Program: Rory Hackney
 
