@@ -8,7 +8,7 @@
 
 [Certificate Program: Rory Hackney](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Certificate-Program:-Rory-Hackney)
 
-Self-Taught: Blake Agrade
+[Self-Taught: Blake Agrade](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Self-Taught:-Blake-Agrade)
 
 [Certificate and Self-Taught/Personal Path: Mich Iwata](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Mich-Iwata)
 
