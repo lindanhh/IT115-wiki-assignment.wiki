@@ -1,7 +1,7 @@
 # Table of Contents
 
-Home Page
-Table of Contents
+[Home Page](https://github.com/lindanhh/IT115-wiki-assignment/wiki)
+[Table of Contents](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Table-of-Contents)
 Bachelor's Program/Associate Transfer: Thuy-Trang Linda Danh
 Certificate Program: Rory Hackney
 Self-Taught: Blake Agrade
