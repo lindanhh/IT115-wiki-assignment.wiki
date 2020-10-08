@@ -6,7 +6,7 @@
 
 [Bachelor's Program/Associate Transfer: Thuy-Trang Linda Danh](https://github.com/lindanhh/IT115-wiki-assignment/wiki/BACS-BAS-AAS-T:-Thuy-Trang-Linda-Danh)
 
-Certificate Program: Rory Hackney
+[Certificate Program: Rory Hackney](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Certificate-Program:-Rory-Hackney)
 
 Self-Taught: Blake Agrade
 
