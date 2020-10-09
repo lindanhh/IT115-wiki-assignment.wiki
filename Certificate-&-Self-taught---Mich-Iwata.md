@@ -1,6 +1,6 @@
-# **BACS, BAS, AAS, Certificate, Code Camp, Self-Taught...Which One To Choose And Why**
+# **BACS, BAS, AAS, Certificate, Code Camp, Self-Taught...**
 
-By Michito Iwata
+## By Michito Iwata
 
 Choice of learning path: **Certificate** and **Self-Taught**
 
