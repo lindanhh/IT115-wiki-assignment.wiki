@@ -1,5 +1,5 @@
 # Bachelor's Program and Associate Transfer Program
-Thuy-Trang Linda Danh
+Linda Danh
 
 "insert your info here"
 
