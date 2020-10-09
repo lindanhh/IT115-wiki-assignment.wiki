@@ -1,6 +1,9 @@
 # Bachelor's Program and Associate Transfer Program
-Linda Danh
+## Bachelors Program
 
-"insert your info here"
+
+## Associate Transfer Program
+
+
 
 [Table of Contents](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Table-of-Contents)
