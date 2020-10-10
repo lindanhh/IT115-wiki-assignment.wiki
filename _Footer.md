@@ -10,4 +10,4 @@ The code camp or boot camp method of learning coding can be very effective as it
 
 **Time** - Another advantage of code camps is the time it takes to complete it. Code camps can allow a person to rapidly pick up a skill and potentially get employed in that field quicker. 
 
-**Accessibility** -
+**Accessibility** -  
