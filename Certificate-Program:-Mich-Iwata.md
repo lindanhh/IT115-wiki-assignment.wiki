@@ -2,7 +2,20 @@
 
 ## By Michito Iwata
 
-Choice of learning path: **Certificate** and **Self-Taught**
+Choice of learning path: **Certificate** 
+
+**Pros**:
+
+Most flexible access to coursework
+Can be completed while working full-time
+If you are in an online certificate program, you are not limited by geography. You can attend school anywhere
+Cost effective and shorter engagement 
+
+**Cons**:
+
+More challenging to develop faculty mentoring relationships
+More challenging to get involved in campus-based activities and services
+Credentials will not be viewed as same as degrees
 
 My reason for choosing the learning path above is based on a fact that required time for educational commitment. Although I'm generally interested to learn, I am 40 years old and feel that it is not a viable option for me to commit to ~4 years of school at this point of my life. Instead, I have chosen the alternative and decided to join a couple different certificate programs (in addition to the certificate program at SCC). Another reason is flexibility - I am able to study when I choose to and at my own pace. 
 
