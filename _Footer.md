@@ -12,4 +12,6 @@ The code camp or boot camp method of learning coding can be very effective as it
 
 **Accessibility** -  Colleges typically require people to meet certain criteria such as grades, admission fees, etc but code camps often don't require much to enter typically as long as the fee is paid and there is a willingness to learn a person can enroll.
 
-## Disadvantages of Code Camp method (Boot Camp)
+## Disadvantages of The Code Camp method (Boot Camp)
+**Pace** - Code Camps often have a very rapid pace which can leave little time for those who might have trouble keeping up. Code Camps usually move at a rapid pace and cover a broad amount of topics which can be overwhelming to some.
+
