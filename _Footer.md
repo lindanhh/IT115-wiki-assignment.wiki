@@ -3,4 +3,4 @@
 ## The Code Camp Way
 ### By: Byron Shepard
 
-The code camp or boot camp method of learning coding can be very effective as it makes a person completely focus on one subject intensely. 
+The code camp or boot camp method of learning coding can be very effective as it makes a person completely focus on one subject intensely. This learning method can be helpful to some people as it rapidly builds skill and knowledge in a subject. 
