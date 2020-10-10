@@ -5,9 +5,11 @@
 
 The code camp or boot camp method of learning coding can be very effective as it makes a person completely focus on one subject intensely. This learning method can be helpful to some people as it rapidly builds skill and knowledge in a subject. Boot camps have their advantages and disadvantages it can be at times very stressful for some.
 
-## Advantages of Code Camp method
+## Advantages of The Code Camp method (Boot Camp)
 **Cost**- Code Camps can be cost-effective when compared to going to college as the price of going to college can be many times more than going to a boot camp.
 
 **Time** - Another advantage of code camps is the time it takes to complete it. Code camps can allow a person to rapidly pick up a skill and potentially get employed in that field quicker. 
 
 **Accessibility** -  Colleges typically require people to meet certain criteria such as grades, admission fees, etc but code camps often don't require much to enter typically as long as the fee is paid and there is a willingness to learn a person can enroll.
+
+## Disadvantages of Code Camp method (Boot Camp)
