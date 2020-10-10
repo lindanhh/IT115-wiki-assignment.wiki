@@ -5,7 +5,7 @@
 
 ## Certificate advantages:
 
-Certificates allow working adults who work full-time to attend school, perhaps is a great working model for those who want to pursue higher caliber positions, or career change. Typically these programs will offer flexible access to coursework and If you are in an online certificate program, you are not limited by geography. You can attend school anywhere. Some positions require that you hold a specific certification also. In comparison to 4 year degrees, it is shorter engagement period and more cost effective. 
+**Certificates** offer educational access to individuals working full time - This is perhaps a great working model for those who want to pursue higher caliber positions, or maybe a career change. Typically these programs will offer flexible access to coursework. Furthermore, if you are in an online certificate program, you are not limited by geography. You can attend school anywhere. In comparison to 4 year degrees, it is shorter engagement period and more cost effective if this models suits one's situation. 
 
 My reason for choosing the certificate learning path (along with teaching myself) is due to the length of commitment. Although I'm generally interested to learn, I am 40 years old and feel that it is not a viable option for me to commit to ~4 years of school at this point of my life. Instead, I have decided to join a couple different certificate programs (in addition to the certificate program at SCC). Another reason is flexibility - I am able to study at my own pace. 
 
