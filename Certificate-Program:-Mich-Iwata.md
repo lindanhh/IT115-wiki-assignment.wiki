@@ -1,9 +1,9 @@
 # **BACS, BAS, AAS, Certificate, Code Camp, Self-Taught...**
 
-###Choice of learning path: **Certificate** 
-##By Michito Iwata
+### Choice of learning path: **Certificate** 
+## By Michito Iwata
 
-##Certificate advantages:
+## Certificate advantages:
 
 Certificates allow working adults who work full-time to attend school, perhaps is a great working model for those who want to pursue higher caliber positions, or career change. Typically these programs will offer flexible access to coursework and If you are in an online certificate program, you are not limited by geography. You can attend school anywhere. Some positions require that you hold a specific certification also. In comparison to 4 year degrees, it is shorter engagement period and more cost effective. 
 
