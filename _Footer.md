@@ -1,3 +1,9 @@
+## Table of Contents
+[Home](https://github.com/lindanhh/IT115-wiki-assignment/wiki)
+
+[Navigation](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Table-of-Contents)
+
+
 # BACS, BAS, AAS, Certificate, Code Camp, Self-Taught...Which One To Choose And Why
 ***
 ## The Code Camp Way
@@ -22,3 +28,5 @@ The code camp or boot camp method of learning coding can be very effective as it
 
 ## **Final Thoughts**  
 Going to Code Camp can be useful for a person to rapidly gain knowledge and give them the potential to change their careers. A person looking into going to Code Camp would have to be ready to absorb a lot of knowledge in a short amount of time. Going to Code Camp would require a person to research what Code Camp is respected and what companies they work with them. 
+
+
