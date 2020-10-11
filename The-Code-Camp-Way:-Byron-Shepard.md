@@ -1,3 +1,9 @@
+# Navigation
+[Home](https://github.com/lindanhh/IT115-wiki-assignment/wiki)
+
+[Table of Contents](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Table-of-Contents)
+
+
 # The Code Camp Way
 
 The code camp or boot camp method of learning coding can be very effective as it makes a person completely focus on one subject intensely. This learning method can be helpful to some people as it rapidly builds skill and knowledge in a subject. Boot camps have their advantages and disadvantages it can be at times very stressful for some.
@@ -18,3 +24,4 @@ The code camp or boot camp method of learning coding can be very effective as it
 
 ## **Final Thoughts**
 Going to Code Camp can be useful for a person to rapidly gain knowledge and give them the potential to change their careers. A person looking into going to Code Camp would have to be ready to absorb a lot of knowledge in a short amount of time. Going to Code Camp would require a person to research what Code Camp is respected and what companies they work with them.
+
