@@ -20,4 +20,4 @@ The code camp or boot camp method of learning coding can be very effective as it
 **Not Accepted Everywhere** - Code Camps may not be recognized by some employers. Employers might not prefer a candidate who went to a Code Camp over someone who has a degree from a college. 
 
 
-**Final Thoughts** -
+**Final Thoughts** - Code Camp can be useful for a person to rapidly gain knowledge and give them the potential to change their careers. A person looking into going to Code Camp would have to be ready to absorb a lot of knowledge in a short amount of time. 
