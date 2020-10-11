@@ -1,6 +1,6 @@
 # Welcome to the IT115-wiki-assignment wiki!
 ### Below is a brief summary of our subject
-BACS, BAS, AAS, Certificate, Code Camp, or Self-Taught
+BAS, AAS-T, Certificate, Code Camp, or Self-Taught
 
 Which one we chose and why...
 
