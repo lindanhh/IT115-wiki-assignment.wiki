@@ -15,6 +15,9 @@ The code camp or boot camp method of learning coding can be very effective as it
 ## Disadvantages of The Code Camp method (Boot Camp)
 **Pace** - Code Camps often have a very rapid pace which can leave little time for those who might have trouble keeping up. Code Camps usually move at a rapid pace and cover a broad amount of topics which can be overwhelming to some.
 
-**Limited** - Often Code camps often focus on small areas such as one particular code or subject to rapidly build knowledge and experience. With Code Camps being hyper-focused on one subject employers might seek someone who might have a more diverse skillset.
+**Limited** - Often Code camps often focus on small areas such as one particular code or subject to rapidly build knowledge and experience. With Code Camps usually being hyper-focused on one subject employers might seek someone who might have a more diverse skillset.
 
-**Not Accepted Everywhere** 
+**Not Accepted Everywhere** - Code Camps may not be recognized by some employers. Employers might not prefer a candidate who went to a Code Camp over someone who has a degree from a college. 
+
+
+**Final Thoughts** -
