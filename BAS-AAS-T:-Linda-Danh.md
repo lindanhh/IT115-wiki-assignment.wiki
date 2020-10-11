@@ -1,10 +1,13 @@
 # Bachelor's Program and Associate Transfer Program
-## Bachelors Program
-A bachelors is a four-year degree program in a specific study.
+## Bachelor's Program
+A bachelor's degree is a four-year degree program that consists of at least 120 college credits that is divided between general education and a major field of study. 
+
+There are 3 main titles of bachelor’s degrees, BA, BS, and BFA. 
 
 
-## Associates Transfer Program
 
+## Associate's Transfer Program
+While a bachelor’s degree is a 4 year degree, the associate’s degree takes two years to complete.
 
 
 [Table of Contents](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Table-of-Contents)
