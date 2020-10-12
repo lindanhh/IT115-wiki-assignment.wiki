@@ -1,8 +1,8 @@
 # Bachelor's Program and Associate Transfer Program
 ## Bachelor's Program
-A bachelor's degree is a four-year degree program that consists of at least 120 college credits that is divided between general education and a major field of study. It typically takes 4 years to complete a bachelor’s degree if you’re going to school as a full-time student. Going part-time will essentially take longer, considering your schedule.
+A bachelor's degree is a four-year degree program that consists of at least 120 college credits that are divided between general education and a major field of study. It typically takes 4 years to complete a bachelor’s degree if you’re going to school as a full-time student. Going part-time will essentially take longer, depending on your schedule.
 
-There are 3 main titles of bachelor’s degrees, BA, BS, and BFA. 
+There are 3 main types of bachelor’s degrees: BA, BS, and BFA. 
 
 
 
