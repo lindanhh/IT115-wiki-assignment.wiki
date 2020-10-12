@@ -19,6 +19,8 @@ Self paced learning and the ability to choose when or where you learn is a big d
 
 **Employment**: While employment in web development has been obtained through all forms of education, including being self-taught, the reality is that sometimes employers still value proof of a traditional school education and will prioritize interviews to those individuals.
 
+## Is It Right For You?
+
 Choosing to be self taught all comes down to your priorities and availability. It is very useful for those with full time jobs, families, or those who just want to learn a new skill on the side. Having a strong motivation to complete tasks individually, and the ability to keep yourself accountable is important to success in educating yourself in web development. Importantly, how much effort and accountability you place on pushing yourself to seeking and creating dynamic examples demonstrating your new abilities and skills will ultimately be how you succeed being self taught.
 
 [Table of Contents](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Table-of-Contents)
