@@ -17,4 +17,4 @@
 PICK A TOPIC: Messeret Debebe
 
 ___Note: Associate's Program and Code Camp still need pages, so Byron and Messeret should decide which they want.___
-___Note: Linked Byron's page.__ Mich-10/12 2:26 AM
+__Note: Linked Byron's page.__ Mich-10/12 2:26 AM
