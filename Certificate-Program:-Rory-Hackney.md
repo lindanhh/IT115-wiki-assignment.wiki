@@ -17,16 +17,16 @@ After completing a certificate program, students are qualified to work as entry-
 ## CONS
 
 ### Cost:
-While certificate programs can be very inexpensive, teaching yourself with the resources and even certifications available online for free or by paying only the fees associated with taking certification tests can be even cheaper. That said, some employers do value applicants with college certifications over self-taught applicants.
+While certificate programs can be very inexpensive, [teaching yourself](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Self-Taught:-Blake-Agrade) with the resources and even certifications available online for free or by paying only the fees associated with taking certification tests can be even cheaper. That said, some employers do value applicants with college certifications over self-taught applicants.
 
 ### Time:
-While certificate programs do take only a year to complete, an intensive Code Camp takes even less (though they typically leave little room for other responsibilities, such as work or family). Teaching yourself fully online can also be more flexible, and you can focus just on the skills you need to qualify for the specific field you're interested in to speed up the process.
+While certificate programs do take only a year to complete, an intensive [Code Camp](https://github.com/lindanhh/IT115-wiki-assignment/wiki/The-Code-Camp-Way:-Byron-Shepard) takes even less (though they typically leave little room for other responsibilities, such as work or family). Teaching yourself fully online can also be more flexible, and you can focus just on the skills you need to qualify for the specific field you're interested in to speed up the process.
 
 ### Results:
-While certificate programs will qualify students for some entry level web developer jobs, the fact is that an associate program, or even a bachelor's program, will qualify students for more, help them create a bigger body of work, and teach them more advanced concepts.
+While certificate programs will qualify students for some entry level web developer jobs, the fact is that an [associate program, or even a bachelor's program](https://github.com/lindanhh/IT115-wiki-assignment/wiki/BAS-AAS-T:-Linda-Danh), will qualify students for more, help them create a bigger body of work, and teach them more advanced concepts.
 
 ## Is A Certificate Program For Me?
-When it comes down to it, which program you need is a balance of factors. Do you want to qualify for more jobs, and know more advanced concepts when you graduate? A bachelor's program is probably better for you. Do you want to finish as quickly as possible in order to qualify for a better job? A code camp or online learning might be best. In the end, certificate programs are for those who want a balance: to gain a varied skill-set that qualifies them for jobs, while retaining speed, flexibility, and a lowered cost. Note: certificate programs are also good for those who already have a degree in a related field, such as design.
+When it comes down to it, which program you need is a balance of factors. Do you want to qualify for more jobs, and know more advanced concepts when you graduate? A bachelor's program is probably better for you. Do you want to finish as quickly as possible in order to qualify for a better job? A code camp or online learning might be best. In the end, certificate programs are for those who want a balance: to gain a varied skill-set that qualifies them for jobs, while retaining speed, flexibility, and a lowered cost. Note: certificate programs are also good for those who already have a degree in a related field, such as design, or experience working in a related field.
 
 Personally, I chose a certificate program because of the flexibility (I work retail), low cost (I don't receive federal aid), and results (I don't need a full bachelor's because I already have an art degree, which gave me the skills to design).
 
