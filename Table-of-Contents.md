@@ -14,7 +14,4 @@
 
 [The Code Camp Way: Byron Shepard](https://github.com/lindanhh/IT115-wiki-assignment/wiki/The-Code-Camp-Way:-Byron-Shepard)
 
-PICK A TOPIC: Messeret Debebe
-
-___Note: Associate's Program and Code Camp still need pages, so Byron and Messeret should decide which they want.___
-__Note: Linked Byron's page.__ Mich-10/12 2:26 AM
+[PICK A TOPIC: Messeret Debebe](https://github.com/lindanhh/IT115-wiki-assignment/wiki/PICK-A-TOPIC:-Messeret-Debebe)
