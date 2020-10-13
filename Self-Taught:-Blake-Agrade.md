@@ -1,7 +1,7 @@
 # Self Teaching Method
 
 The self taught method can be just as viable a form of education in Web Development as more traditional methods of education. Self taught developers have seen success in the industry alongside developers that have gone through formal schooling programs, like an 
-[AAS](https://github.com/lindanhh/IT115-wiki-assignment/wiki/BACS-BAS-AAS-T:-Thuy-Trang-Linda-Danh) or a [Certificate program](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Certificate-Program:-Rory-Hackney). 
+[AAS](https://github.com/lindanhh/IT115-wiki-assignment/wiki/BAS-AAS-T:-Linda-Danh) or a [Certificate program](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Certificate-Program:-Rory-Hackney). 
 
 ## Advantages
 **Scheduling**: For people who feel like traditional education systems are not for them, or those who have obligations that impede on their ability to attend a formal school, being self taught is a great avenue towards learning a new skill and changing careers.
