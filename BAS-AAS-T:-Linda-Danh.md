@@ -2,7 +2,7 @@
 ## Bachelor's Program
 A bachelor's degree is a four-year degree program that consists of at least 120 college credits that are divided between general education and a major field of study. It typically takes 4 years to complete a bachelor’s degree if you’re going to school as a full-time student. Going part-time will essentially take longer, depending on your schedule.
 
-There are 3 main types of bachelor’s degrees: [BA](https://en.wikipedia.org/wiki/Bachelor_of_Arts), [BS](https://en.wikipedia.org/wiki/Bachelor_of_Science), and [BFA](https://en.wikipedia.org/wiki/Bachelor_of_Fine_Arts). 
+There are 3 main types of bachelor’s degrees: [BA](https://en.wikipedia.org/wiki/Bachelor_of_Arts), [BS](https://en.wikipedia.org/wiki/Bachelor_of_Science), and [BFA](https://en.wikipedia.org/wiki/Bachelor_of_Fine_Arts). While these are the three main types of bachelor’s degrees, there are also a vast variety of majors including STEM subjects, arts, and social sciences.
 
 
 
