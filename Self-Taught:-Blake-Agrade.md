@@ -9,7 +9,7 @@ Self paced learning and the ability to choose when or where you learn is a big d
 
 **Subject Matter and pace**: This allows someone to hand pick ideas, languages, and systems that they would like to learn more about, and to what extent of depth they learn. Aside from learning the basics, one is not bound to only choose the topics as defined by a school program or professor, nor is the pace set by others.
 
-**Cost** Anyone with or without available funds can be self taught. Access to the internet and some basic computer access is all one needs to begin learning from the vast amounts of free learning content available on the internet.
+**Cost:** Anyone with or without available funds can be self taught. Access to the internet and some basic computer access is all one needs to begin learning from the vast amounts of free learning content available on the internet.
 
 ## Disadvantages
 
@@ -21,6 +21,6 @@ Self paced learning and the ability to choose when or where you learn is a big d
 
 ## Is It Right For You?
 
-Choosing to be self taught all comes down to your priorities and availability. It is very useful for those with full time jobs, families, or those who just want to learn a new skill on the side. Having a strong motivation to complete tasks individually, and the ability to hold yourself accountable, is important for success in educating yourself in web development. Importantly, how much effort and accountability you place on pushing yourself, and seeking and creating dynamic examples demonstrating your new abilities and skills, will ultimately be how you succeed being self taught.
+Choosing to be self taught all comes down to your priorities and availability. It is very useful for those with full time jobs, families, or those who just want to learn a new skill on the side. Having a strong motivation to complete tasks individually, and the ability to hold yourself accountable, is important for success in educating yourself. Importantly, how much effort and accountability you place on pushing yourself, and seeking and creating dynamic examples demonstrating your new abilities and skills, will ultimately be how you succeed being self taught.
 
 [Table of Contents](https://github.com/lindanhh/IT115-wiki-assignment/wiki/Table-of-Contents)
